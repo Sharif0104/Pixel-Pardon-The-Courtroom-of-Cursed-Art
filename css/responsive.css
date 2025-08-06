@@ -1,0 +1,22 @@
+/* responsive.css - Responsive styles for Pixel Pardon */
+@media (max-width: 700px) {
+  main {
+    max-width: 98vw;
+    padding: 0.5rem;
+  }
+  nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  section {
+    margin-bottom: 1.2rem;
+  }
+}
+@media (max-width: 480px) {
+  h1, h2 {
+    font-size: 1.1rem;
+  }
+  main {
+    padding: 0.2rem;
+  }
+}
